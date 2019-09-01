@@ -3,22 +3,6 @@
 
 ## Getting Started
 
-### How to run the FrontEnd App
-
-The program will need node.js and npm which is the node package manager installed on your local PC. It's cross-platform so will be applicable for all systems (windows, macOs etc). The app is wrapped by Expo which can found more details here https://expo.io. You are able to run the app in all simulators of Android, iOS and real phones.
-
-```
-cd ./FrontEnd/HorseRacing
-npm install
-npm start
-```
-
-Key components for the FrontEnd App:
-
-- Wrapper: Expo.io https://expo.io.
-- UI Component: react-native-elements https://react-native-training.github.io/react-native-elements/
-- Navigation: React-navigation https://reactnavigation.org
-
 ### How to run the Ethereum scripts
 
 The smart contract is written by **Solidity** and we used Ethereum for our blockchain development. Key components are:
